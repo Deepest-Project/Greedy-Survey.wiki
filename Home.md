@@ -4,9 +4,9 @@ Here we list and detail out our progress, which includes but is not restricted t
 * Paper reviews
 * Explorations of concepts, domains, fields, and more
 
-# CS231n
+# CS231n Assignments - Github
 * [Jaewon Chung](https://github.com/jaywonchung/Learning-ML/tree/master/Lectures/CS231n/Assignments)
-* [Jinho Lee](https://github.com/elzino/CS231n_assignments)
+* [Jinho Lee ](https://github.com/elzino/CS231n_assignments)
 
 # Papers
 * Deformable Convolutional Networks ([arXiv](https://arxiv.org/abs/1703.06211)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Deformable-Convolutional-Networks))
