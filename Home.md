@@ -2,7 +2,7 @@
 Here we list and detail out our progress, which includes but is not restricted to:
 * Stanford CS231n Assignments
 * Paper reviews
-* Explorations of concepts, domains, fields, and more
+* Explorations of concepts, domains, fields, etc.
 
 # CS231n Assignments - Github
 * [Jaewon Chung](https://github.com/jaywonchung/Learning-ML/tree/master/Lectures/CS231n/Assignments)
