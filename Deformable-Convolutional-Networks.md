@@ -31,3 +31,41 @@ Deformable Convolution:
 ![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/1.jpg)
 
 Deformable RoI pooling:
+> It adds an offset to each bin position in the regular bin partition of the previous RoI pooling. Similarly, the offsets are learned from the preceding feature maps and RoIs, ...
+
+# Detail
+### Deformable Convolutions
+A 3 by 3 kernel vanilla convolution can be written as follows:  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/6.jpg)  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/7.jpg)  
+where R defines the 3 by 3 grid, w is the filter weight matrix, and x is the input feature map.
+
+
+Then we add an extra offset parameter to change this to deformable convolution:  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/8.jpg)  
+
+This offset parameter is learned through a second convolutional network. The N on the following figure is 3 * 3 = 9 for the 3 by 3 deformable convolution case.
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/2.jpg)  
+
+### Deformable RoI Pooling
+As in the case of deformable convolutions, from the following vallina RoI pooling,  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/9.jpg)  
+we add an extra offset parameter to change this to deformable RoI pooling:  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/10.jpg)  
+
+This offset parameter is learned through a fully connected layer.  
+
+### Deformable Position-Sensitive RoI Pooling
+We obtain PS-RoI pooling from the RoI pooling equation by changing the x to x_{i,j}.  
+In this case, the offset parameters are learned from a second convolutional network, following the spirit of Fast R-CNN.  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/4.jpg)  
+
+# Result
+The effect of these deformable layers is that the receptive field is adaptively adjusted according to the objects' scale and shape.  
+![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/5.jpg)  
+
+# Experiment
+이 부분은 논문으로 대체합니다.
+
+# Discussion
+Parameter 개수가 많이 늘지는 않아 모델의 측면에서는 lightweight이지만, 구현이 상당히 귀찮은데 비해 성능 향상은 그리 높지는 않은 것 같습니다. Default convolution grid + offset으로 이원화하여 각각을 convolution layer로 나눠 학습하기 보다는 이 둘을 합쳐서 하나로 만들어보고 싶습니다.
