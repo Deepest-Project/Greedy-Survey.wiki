@@ -60,11 +60,12 @@ We obtain PS-RoI pooling from the RoI pooling equation by changing the x to x_{i
 In this case, the offset parameters are learned from a second convolutional network, following the spirit of Fast R-CNN.  
 ![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/4.jpg)  
 
-# Result
-The effect of these deformable layers is that the receptive field is adaptively adjusted according to the objects' scale and shape.  
+# Deformable Convolutional Networks
+Both deformable convolutional layers and deformable RoI pooling layers have the same input and output dimensions as their vanilla versions. Thus, they can readily replace their vanilla counterparts. The resulting CNNs are called deformable ConvNets.
+The main effect of adding these deformable layers is that the receptive field is adaptively adjusted according to the objects' scale and shape.  
 ![](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Deformable%20Convolutional%20Networks/5.jpg)  
 
-# Experiment
+# Experiments and Results
 이 부분은 논문으로 대체합니다.
 
 # Discussion
