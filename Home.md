@@ -10,4 +10,4 @@ Here we list and detail out our progress, which includes but is not restricted t
 
 # Papers
 * [01.05] Deformable Convolutional Networks ([arXiv](https://arxiv.org/abs/1703.06211)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Deformable-Convolutional-Networks))
-* [01.05] Generative Adversarial Nets ([arXiv](https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets))
+* [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets))
