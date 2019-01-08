@@ -14,4 +14,4 @@
 6) Jensen–Shannon Shannon divergence
 
 # File link
-link
+link(https://github.com/Deepest-Project/Greedy-Survey/raw/master/Papers/Generative%20Adversarial%20Nets/Background%20knowledge%20for%20Generative%20Adversarial%20Nets.pdf)
