@@ -15,4 +15,4 @@
 2) Star GANs
 
 # File link
-[link](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Generative%20Adversarial%20Nets/Reviewing%20some%20presentations%20about%20Generatvie%20Adversarial%20Nets.pdf)
+[link](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Generative%20Adversarial%20Nets/Reviewing%20presentations%20about%20Generative%20Adversarial%20Nets.pdf)
