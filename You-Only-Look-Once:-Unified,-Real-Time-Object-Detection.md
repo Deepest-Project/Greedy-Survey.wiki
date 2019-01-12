@@ -115,6 +115,9 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 ### Limiations of YOLO
 * YOLO imposes spatial constrains on bounding box predictions since each gird cell only predicts two boxes and can only have on class.<br />
 This spatial constrain **limits the number of nearby objects** that our model can predict.
+* Since our model learns to predict bounding boxes from data, it struggles to generalize to objects in new or unusual aspect ratios or configurations. <br />
+Our model also uses relatively coarse features for predicting bounding boxes since our architecture has multiple downsampling layers from the input image.
+* Our function treats errors the same in small bounding boxes versus large bounding boxes. (they think it' not enough to predict the square root of the bounding box width and height instead of the width and height directly.
 
 
 # Experiments and Results
