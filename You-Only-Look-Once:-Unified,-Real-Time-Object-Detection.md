@@ -49,14 +49,14 @@
 * if **center of an object falls into a grid cell**, that grid cell is **respensible for** detecting that object. <br />
 * Each grid cell predicts **B bounding boxes** and **confidence score** for those boxes.
 
-#### Confidence: 
+#### confidence: 
 <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/confidence.PNG?raw=true" width="20%" height="20%">
 
 #### bounding boxes:
 * Each bounding box consists of **5 predictions: x, y, w, h, and confidence.**
 
 #### conditional class probabilities:
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/conditional-class-probability.PNG?raw=true" width="50%" height="50%"><br />
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/conditional-class-probability.PNG?raw=true" width="20%" height="20%"><br />
 * Each grid cell also predicts **C conditional class probabilites**.
 
 #### class-specific confidence score:
