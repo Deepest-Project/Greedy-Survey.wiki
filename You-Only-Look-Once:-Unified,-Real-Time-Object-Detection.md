@@ -109,7 +109,7 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 > At the training time we only want one bounding box predictor to be responsible for predicting an object based on which prediction has **the highest current IOU** with the ground truth.
 >
 > Assign one predictor to be "responsible" for prediction an object based on which prediction has the highest current IOU with the ground truth. <br />
->\* [link](https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/Non_Maxium_Supression.pdf)
+>\* [detail](https://docs.google.com/presentation/d/1aeRvtKG21KHdD5lg6Hgyhx5rPq_ZOsGjG5rJ1HP7BbA/pub?start=false&loop=false&delayms=3000&slide=id.g137784ab86_4_1318)
 
 # Experiments and Results
 
