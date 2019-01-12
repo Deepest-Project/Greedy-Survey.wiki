@@ -67,7 +67,7 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 
 
 ### Design
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/architecture.PNG?raw=true" width="50%" height="50%">
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/architecture.PNG?raw=true" width="70%" height="70%">
 
 * **GoogleLeNet** + 2 fully connected layers
 * replace inception modules with **1 x 1 reduction layers** followed by 3 x 3 convolutional layers. 
@@ -90,8 +90,9 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 
 <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_i.PNG?raw=true" width="5%" height="5%"> : if object appears in cell i
 
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_ij.PNG?raw=true" width="5%" height="5%"> : jth bounding box predictor in cell i is "responsible for that prediction.
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_ij.PNG?raw=true" width="5%" height="5%"> : jth bounding box predictor in cell i is "responsible" for that prediction.
 
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/noobj_ij.PNG?raw=true" width="5%" height="5%"> : jth bounding box predictor in cell i with no object.
 * optimize for **sum-squared error**. It weights **localization error equally with classification error** which may not be ideal.
 * many gird cells do not contain any object. -> pushing the "confidence" scores of these cells <br />
 -> **overpowering the gradient** form cells that do contain object.
