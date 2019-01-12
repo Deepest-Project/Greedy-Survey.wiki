@@ -85,6 +85,13 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 
 <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/activation.PNG?raw=true" width="40%" height="40%">
 
+#### loss function:
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/loss.PNG?raw=true" width="70%" height="70%">
+
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_i.PNG?raw=true" width="5%" height="5%"> : if object appears in cell i
+
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_ij.PNG?raw=true" width="5%" height="5%"> : jth bounding box predictor in cell i is "responsible for that prediction.
+
 * optimize for **sum-squared error**. It weights **localization error equally with classification error** which may not be ideal.
 * many gird cells do not contain any object. -> pushing the "confidence" scores of these cells <br />
 -> **overpowering the gradient** form cells that do contain object.
@@ -99,16 +106,10 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 > To partially address this we predict **the square root of the bounding box width and height** instead of the width and height directly
 >
 
-> At the trainin time we only want one bounding box predictor to be responsible for predicting an object based on which prediction has **the highest current IOU** with the ground truth.
+> At the training time we only want one bounding box predictor to be responsible for predicting an object based on which prediction has **the highest current IOU** with the ground truth.
 >
-> Assign one predictor to be "respensible" for prediction an object based on which prediction has the highest current IOU with the ground truth. 
-
-#### loss fuction:
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/loss.PNG?raw=true" width="70%" height="70%">
-
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_i.PNG?raw=true" width="5%" height="5%"> : if object appears in cell i
-
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/obj_ij.PNG?raw=true" width="5%" height="5%"> : jth bounding box predictor in cell i is "responsible for that prediction.
+> Assign one predictor to be "responsible" for prediction an object based on which prediction has the highest current IOU with the ground truth. <br />
+>\* [link](https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/Non_Maxium_Supression.pdf)
 
 # Experiments and Results
 
