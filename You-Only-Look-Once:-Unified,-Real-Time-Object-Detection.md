@@ -67,7 +67,7 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 
 
 ### Design
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/architecture.PNG?raw=true" width="70%" height="70%">
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/architecture.PNG?raw=true" width="80%" height="80%">
 
 * **GoogleLeNet** + 2 fully connected layers
 * replace inception modules with **1 x 1 reduction layers** followed by 3 x 3 convolutional layers. 
