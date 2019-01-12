@@ -110,7 +110,12 @@ the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 > At the training time we only want one bounding box predictor to be responsible for predicting an object based on which prediction has **the highest current IOU** with the ground truth.
 >
 > Assign one predictor to be "responsible" for prediction an object based on which prediction has the highest current IOU with the ground truth. <br />
->\* [detail](https://docs.google.com/presentation/d/1aeRvtKG21KHdD5lg6Hgyhx5rPq_ZOsGjG5rJ1HP7BbA/pub?start=false&loop=false&delayms=3000&slide=id.g137784ab86_4_1318)
+>\* non-maximal suppression adds 2-3% in mAP.[detail](https://docs.google.com/presentation/d/1aeRvtKG21KHdD5lg6Hgyhx5rPq_ZOsGjG5rJ1HP7BbA/pub?start=false&loop=false&delayms=3000&slide=id.g137784ab86_4_1318)
+
+### Limiations of YOLO
+* YOLO imposes spatial constrains on bounding box predictions since each gird cell only predicts two boxes and can only have on class.<br />
+This spatial constrain **limits the number of nearby objects** that our model can predict.
+
 
 # Experiments and Results
 
