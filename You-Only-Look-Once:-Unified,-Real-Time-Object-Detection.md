@@ -56,8 +56,12 @@
 * Each bounding box consists of **5 predictions: x, y, w, h, and confidence.**
 
 #### conditional class probabilities:
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/class-specific-confidence-scores.PNG?raw=true" width="50%" height="50%"><br />
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/conditional-class-probability.PNG?raw=true" width="50%" height="50%"><br />
 * Each grid cell also predicts **C conditional class probabilites**.
+
+#### class-specific confidence score:
+<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/You%20Only%20Look%20Once/class-specific-confidence-scores.PNG?raw=true" width="50%" height="50%"><br />
+* At test time we **multiply** the conditional class probabilities and the individual box confidence predictions.
 
 the predictions are encoded as an **S x S x (B * 5 + C) tensor.**
 
