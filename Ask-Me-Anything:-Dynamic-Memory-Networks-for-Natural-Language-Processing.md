@@ -15,6 +15,7 @@ Now let us analyze the above mechanism in terms of z_t and r_t with a bit of int
 # Introduction
 The importance of QA(Question Answering) problems in NLP:
 > Most, if not all, tasks in natural language processing can be cast as a question answering problem
+<img src="https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/Dynamic%20Memory%20Networks/QA%20example.png" width=400>
 
 Dynamic Memory Network (DMN):
 > ... a neural network based framework for general question answering tasks that is trained using raw input-question-answer triplets.
