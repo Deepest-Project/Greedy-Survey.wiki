@@ -68,7 +68,7 @@ Loss Function: ![image](https://user-images.githubusercontent.com/39009836/51185
 
 Sparse Coding Based SR 논문 [arxiv](http://www.ifp.illinois.edu/~jyang29/papers/TIP10-SR.pdf)을 정독하기 어려운 관계로, Sparse Coding 자체와 SRCNN을 비교해본다.
 
-![Sparse Coding SR in a view of SRCNN](5.JPG)
+![Sparse Coding SR in a view of SRCNN](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Papers/SRCNN/5.JPG)
 
 (https://bskyvision.com/177)  
 에서 설명한 Sparse coding(DMOS를 예측하는 방법)과 SRCNN을 비교한다.
