@@ -1,11 +1,14 @@
 # Resources
 
 [arxiv](https://arxiv.org/abs/1501.00092)
+
 [Youtube, TensorFlow KR 논문읽기 모임](https://www.youtube.com/watch?v=1jGr_OFyfa0)
 
 # Abstract
 
-
+* SISR(Single-Image Super-Resolution) 문제에 최초로 딥러닝을 적용하였다.
+* 이전의 State-of-art 방법이었던 Sparse-coding Based SR이 CNN의 관점으로도 해석할 수 있음을 보였다.
+* 다양한 색상 채널, Kernel Size에 대해 실험했으며 색상 채널은 RGB일때 가장 좋게, Kernel Size는 Performance와 Time이 Compromise하는 결과를 보였다.
 
 # Introduction
 
@@ -25,9 +28,12 @@ SRCNN, VDSR 등 pre-upsampling 기반의 SISR 기법에서 주로 사용되었�
 
 # Experiments and Results
 
+참고 - Github TesorFlow Code(https://github.com/tegg89/SRCNN-Tensorflow)
+
 ## Experiments 
 
 (image2)
+
 **1. Patch Extraction**
 Input Image를 같은 Size(논문에서는 33 * 33)의 Patch로 조각낸다.
 
@@ -38,10 +44,17 @@ Conv1 - Relu1 Layer를 거쳐 두께 n_1의 feature map을 생성한다.
 Conv2 - Relu2 Layer를 거쳐 두께 n_2의 feature map을 생성하며, 이는 모델에 nonlinearity를 모델에 부여하는 역할을 한다.
 
 **4. Reconstruction**
+Conv3 Layer를 거쳐 Restored Image를 생성한다.  
+(loss function)
 
+실제로 model을 evaluate할 때는 각각의 patch를 merge하여 하나의 이미지로 합치는 과정이 수반된다(따라서 Zero Padding을 하지 않을 경우 output이 HR이미지에서 테두리를 잘라낸 형태가 된다).
 
 ## Results
 
+(images)
+
 # Discussion
+
+
 
 ## Sparse-Coding Based Method와의 비교
