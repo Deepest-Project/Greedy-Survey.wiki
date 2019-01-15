@@ -26,6 +26,10 @@
 Image Upsampling(이미지 사이즈 키우기)를 할 때 쓰이는 방법 중 하나. [Wikipedia](https://en.wikipedia.org/wiki/Bicubic_interpolation)  
 SRCNN, VDSR 등 pre-upsampling 기반의 SISR 기법에서 주로 사용되었으나, Interpolation은 그 비용이 적지 않고, 기존의 이미지에 대한 추가적인 정보를 전혀 제공하지 않는다는 지적 때문에 ESPCN 등의 post-upsampling SISR 기법들이 나오기도 하였다.
 
+**Sparse Coding**
+
+(https://bskyvision.com/177)
+
 # Experiments and Results
 
 참고 - Github TesorFlow Code(https://github.com/tegg89/SRCNN-Tensorflow)
@@ -55,6 +59,20 @@ Conv3 Layer를 거쳐 Restored Image를 생성한다.
 
 # Discussion
 
-
-
 ## Sparse-Coding Based Method와의 비교
+
+(image)
+
+Sparse Coding Based SR 논문 [arxiv](http://www.ifp.illinois.edu/~jyang29/papers/TIP10-SR.pdf)을 정독하기 어려운 관계로, Sparse Coding 자체와 SRCNN을 비교해본다.
+
+(https://bskyvision.com/177)  
+에서 설명한 Sparse coding(DMOS를 예측하는 방법)과 SRCNN을 비교한다.
+
+* *Representation* 은 새로운 Image의 특성을 뽑아내서 새로운 열벡터를 만드는 것에 해당한다.
+* *Non-linear mapping* 은 각 atom에 해당하는 DMOS 값을 대응시키는 과정에 해당한다.
+* *Reconstruction*은 계수들을 DMOS값에 각각 곱해서 최종 결과(Prediction)을 만들어내는 것에 해당한다.  
+
+
+## 질문
+
+Super Resolution 문제에서 Confidence Map을 어떻게 그릴 수 있을까?
