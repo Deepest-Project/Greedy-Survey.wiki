@@ -168,6 +168,7 @@ ranking이 unsatisfactory way라고 생각하지만 많은 paper들이 쓴다. �
 #### 4.3.6 Human Evaluation
 
 <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Show%20and%20Tell/13.PNG?raw=true" width="50%" height="50%">
+
 * This shows that BLEU is not a perfect metric, as it does not capture well the difference between NIC and human descriptions assessed by raters.
 <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Show%20and%20Tell/human.PNG?raw=true" width="50%" height="50%">
 
