@@ -1,7 +1,7 @@
 # Resources
 
-Estimation of Word Representations in Vector Space
-[word2vec arxivEfficient ](https://arxiv.org/abs/1301.3781)
+word2vec: Efficient Estimation of Word Representations in Vector Space
+[arXiv](https://arxiv.org/abs/1301.3781)
 
 More dercription about representations in word2vec:  
 Distributed Representations of Words and Phrases and their Compositionality
