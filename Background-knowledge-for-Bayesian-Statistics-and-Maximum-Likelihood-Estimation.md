@@ -54,3 +54,13 @@ $$y_\text{new} \sim f_{\theta^*}(x_\text{new})$$
 
 where we should sample a single $$y_\text{new}$$.
 
+## Loss Functions in the MLE perspective
+Two famous loss functions, mean square error and cross-entropy error, can be derived using the MLE perspective.
+
+![Loss_functions_MLE]()
+([https://www.slideshare.net/NaverEngineering/ss-96581209](https://www.slideshare.net/NaverEngineering/ss-96581209))
+
+
+
+
+
