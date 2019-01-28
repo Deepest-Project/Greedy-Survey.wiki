@@ -23,16 +23,16 @@ We often use the average log-likelihood function
 
 $$\hat{\mathcal{l}}(\theta;x) = \frac{1}{n} \log \mathcal{L}(\theta;x)$$
 
-since it has preferrable qualities. One of this is illustrated later in this document.
+since it has preferable qualities. One of this is illustrated later in this document.
 
 ## Machine Learning in the MLE perspective
-![ML_model_traditional]()
+![ML_model_traditional](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Concepts/Autoencoders/ML_model_traditional.png)
 
 A traditional machine learning model for classification is visualized as the above: we receive an input image $$x$$ and our model calculates $$f_\theta (x)$$, which is a vector denoting the probability for each class. Then based on our label, we calculate the loss function, which is then optimized using gradient descent. Now, let us view this in a maximum likelihood perspective.
 
-![ML_model_MLE]()
+![ML_model_MLE](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Concepts/Autoencoders/ML_model_MLE.png)
 
-Now, when we create a ML model, we choose a statistical model that our output may follow. Then, our ML model function calculates the parameters of that statistical model. For example, let us assume that our output $$y$$ is one dimensional and has a Gaussian distribution. Then we set $$f_\theta(x)$$ to a two dimensional vector and interpret it as 
+Now, when we create an ML model, we choose a statistical model that our output may follow. Then, our ML model function calculates the parameters of that statistical model. For example, let us assume that our output $$y$$ is one dimensional and has a Gaussian distribution. Then we set $$f_\theta(x)$$ to a two-dimensional vector and interpret it as 
 
 $$f_\theta(x) =\begin{bmatrix}\mu\\\sigma\end{bmatrix}$$.
 
@@ -57,7 +57,7 @@ where we should sample a single $$y_\text{new}$$.
 ## Loss Functions in the MLE perspective
 Two famous loss functions, mean square error and cross-entropy error, can be derived using the MLE perspective.
 
-![Loss_functions_MLE]()
+![Loss_functions_MLE](https://raw.githubusercontent.com/Deepest-Project/Greedy-Survey/master/Concepts/Autoencoders/Loss_functions_MLE.png)
 ([https://www.slideshare.net/NaverEngineering/ss-96581209](https://www.slideshare.net/NaverEngineering/ss-96581209))
 
 
