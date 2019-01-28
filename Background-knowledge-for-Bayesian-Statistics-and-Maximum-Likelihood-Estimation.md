@@ -3,6 +3,7 @@
 - [Wikipedia: Posterior Probability](https://en.wikipedia.org/wiki/Posterior_probability)
 - [Wikipedia: Maximum Likelihood Estimation](https://en.wikipedia.org/wiki/Maximum_likelihood_estimation)
 - Youtube: 오토인코더의 모든 것 [1/3](https://www.youtube.com/watch?v=o_peo6U7IRM), [2/3](https://www.youtube.com/watch?v=rNh2CrTFpm4), [3/3](https://www.youtube.com/watch?v=LeVkjCuUdRs)
+- [My blog post(math formula displayed correctly)](https://jaywonchung.github.io/study/machine-learning/MLE-and-ML/)
 
 # Prior probability
 The prior probability distribution of an uncertain quantity is the probability distribution about that quantity **before** some evidence is taken into account. This is often expressed as $$p(\theta)$$.
