@@ -20,4 +20,4 @@ Here we list and detail out our progress, which includes but is not restricted t
 
 # Concepts
 * [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets)/[brief_review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Reviewing-some-presentations-about-Generative-Adversarial-Nets))
-* [01.26] Autoencoders ([background]()/[review]())
+* [01.26] Autoencoders ([background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Bayesian-Statistics-and-Maximum-Likelihood-Estimation)/[review]())
