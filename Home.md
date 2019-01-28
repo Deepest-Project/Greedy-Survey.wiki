@@ -10,7 +10,6 @@ Here we list and detail out our progress, which includes but is not restricted t
 
 # Papers
 * [01.05] Deformable Convolutional Networks ([arXiv](https://arxiv.org/abs/1703.06211)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Deformable-Convolutional-Networks))
-* [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets)/[brief_review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Reviewing-some-presentations-about-Generative-Adversarial-Nets))
 * [01.12] You Only Look Once: Unified, Real Time Object Detection ([arXiv](https://arxiv.org/abs/1506.02640)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/You-Only-Look-Once:-Unified,-Real-Time-Object-Detection))
 * [01.12] Image Super-Resolution Using Deep Convolutional Networks ([arXiv](https://arxiv.org/abs/1501.00092)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/SRCNN:-Image-Super-Resolution-Using-Deep-Convolutional-Networks)/[history](https://github.com/Deepest-Project/Greedy-Survey/wiki/Progress-of-Single-Image-Super-Resolution))
 * [01.12] Ask Me Anything: Dynamic Memory Networks for Natural Language Processing ([arXiv](https://arxiv.org/abs/1506.07285)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Ask-Me-Anything:-Dynamic-Memory-Networks-for-Natural-Language-Processing))
@@ -18,3 +17,7 @@ Here we list and detail out our progress, which includes but is not restricted t
 * [01.19] Show and Tell: A Neural Image Caption Generator ([arXiv](https://arxiv.org/abs/1411.4555)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Show-and-Tell:-A-Neural-Image-Caption-Generator))
 * [01.19] word2vec: Efficient Estimation of Word Representations in Vector Space([arXiv](https://arxiv.org/abs/1301.3781)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/word2vec:-Efficient-Estimation-of-Word-Representations-in-Vector-Space))
 * [01.26] AmbientGAN: Generative Models from Lossy Measurements ([paper](https://openreview.net/forum?id=Hy7fDog0b)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/AmbientGAN:-Generative-Models-from-Lossy-Measurements))
+
+# Concepts
+* [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets)/[brief_review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Reviewing-some-presentations-about-Generative-Adversarial-Nets))
+* [01.26] Autoencoders ([background]()/[review]())
