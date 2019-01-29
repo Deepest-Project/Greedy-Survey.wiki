@@ -25,4 +25,4 @@ Here we list and detail out our progress, which includes but is not restricted t
 * [01.26] Autoencoders ([background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Bayesian-Statistics-and-Maximum-Likelihood-Estimation)/[review]())
 
 # Posts
-* [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([githup repo](https://github.com/jinh0park/cs231n-setup))
+* [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([github repo](https://github.com/jinh0park/cs231n-setup))
