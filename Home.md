@@ -26,3 +26,4 @@ Here we list and detail out our progress, which includes but is not restricted t
 
 # Posts
 * [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([github repo](https://github.com/jinh0park/cs231n-setup))
+* [01.31] Pytorch tutorial with Jupyter Notebook ([github repo](https://github.com/jaywonchung/Pytorch-Tutorial))
