@@ -18,6 +18,7 @@ Here we list and detail out our progress, which includes but is not restricted t
 * [01.19] Show and Tell: A Neural Image Caption Generator ([arXiv](https://arxiv.org/abs/1411.4555)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Show-and-Tell:-A-Neural-Image-Caption-Generator))
 * [01.19] word2vec: Efficient Estimation of Word Representations in Vector Space([arXiv](https://arxiv.org/abs/1301.3781)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/word2vec:-Efficient-Estimation-of-Word-Representations-in-Vector-Space))
 * [01.26] AmbientGAN: Generative Models from Lossy Measurements ([paper](https://openreview.net/forum?id=Hy7fDog0b)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/AmbientGAN:-Generative-Models-from-Lossy-Measurements))
+* [02.02] Fully Convolutional Networks for Semantic Segmentation ([paper](https://arxiv.org/abs/1411.4038)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Fully-Convolutional-Networks-for-Semantic-Segmentation))
 
 # Concepts
 * [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets)/[brief_review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Reviewing-some-presentations-about-Generative-Adversarial-Nets))
