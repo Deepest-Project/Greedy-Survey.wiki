@@ -15,6 +15,8 @@
 * This approach does not make use of pre- and post-processing complications.
 * We define a skip architecture to take advantage of this feature spectrum that combines deep, coarse, semantic information and shallow, fine, appearance information.
 
+<br/>
+
 ### Converting fully connected layers to convolutional layers
 
 <br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Fully%20Convolutional%20Networks.jpg?raw=true"> <br />
@@ -25,6 +27,8 @@ the computation is highly amortized over the overlapping regions of those patche
 * An FCN naturally operates on an input of any size, and produces an output of corresponding (possibly resampled) spatial dimensions.
 * The spatial output maps of these convolutionalized models make them a natural choice for dense problems like semantic segmentation.
 
+<br/>
+
 ### Upsampling is backwards strided convolution(Transpose Convolution)
 
 <br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Transpose%20Convolution.jpg?raw=true"> <br />
@@ -32,6 +36,8 @@ the computation is highly amortized over the overlapping regions of those patche
 * Thus upsampling is performed in-network for end-to-end learning by backpropagation from the pixelwise loss.
 * Note that the deconvolution filter in such a layer need not be fixed (e.g., to bilinear upsampling), but can be learned.
 * We append a 1 * 1 convolution with channel dimension 21 to predict scores for each of the PASCAL classes (including background) at each of the coarse output locations, followed by a deconvolution layer to bilinearly upsample the coarse outputs to pixel-dense outputs.
+
+<br/>
 
 ### Skip Connections
 
@@ -45,9 +51,14 @@ the computation is highly amortized over the overlapping regions of those patche
 
 # Result
 
+* Result 1
 <br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result1.jpg?raw=true"><br />
+* Result 2
 <br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result2.jpg?raw=true"><br />
+* Result 3
 <br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result3.jpg?raw=true"><br />
+* Result 4
 <br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result4.jpg?raw=true"><br />
+* Result 5
 <br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result5.jpg?raw=true"><br />
 
