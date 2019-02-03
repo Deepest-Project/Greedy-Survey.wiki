@@ -46,5 +46,8 @@ the computation is highly amortized over the overlapping regions of those patche
 # Result
 
 <br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result1.jpg?raw=true"><br />
-<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result1.jpg?raw=true"><br />
+<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result2.jpg?raw=true"><br />
+<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result3.jpg?raw=true"><br />
+<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result4.jpg?raw=true"><br />
+<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result5.jpg?raw=true"><br />
 
