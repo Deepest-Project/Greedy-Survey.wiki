@@ -35,7 +35,7 @@ the computation is highly amortized over the overlapping regions of those patche
 
 * Thus upsampling is performed in-network for end-to-end learning by backpropagation from the pixelwise loss.
 * Note that the deconvolution filter in such a layer need not be fixed (e.g., to bilinear upsampling), but can be learned.
-* We append a 1 * 1 convolution with channel dimension 21 to predict scores for each of the PASCAL classes (including background) at each of the coarse output locations, followed by a deconvolution layer to bilinearly upsample the coarse outputs to pixel-dense outputs.
+
 
 <br/>
 
