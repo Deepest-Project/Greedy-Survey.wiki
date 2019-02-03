@@ -17,7 +17,7 @@
 
 ### Converting fully connected layers to convolutional layers
 
-<br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Ambient%20GAN/notation_paper.PNG?raw=true" width="100%" height="100%"> <br />
+<br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Fully%20Convolutional%20Networks.jpg?raw=true"> <br />
 
 * Fully connected layers can also be viewed as convolutions with kernels that cover their entire input regions.
 * Furthermore, while the resulting maps are equivalent to the evaluation of the original net on particular input patches,
@@ -27,15 +27,15 @@ the computation is highly amortized over the overlapping regions of those patche
 
 ### Upsampling is backwards strided convolution(Transpose Convolution)
 
-<br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Ambient%20GAN/notation_paper.PNG?raw=true" width="100%" height="100%"> <br />
+<br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Transpose%20Convolution.jpg?raw=true"> <br />
 
 * Thus upsampling is performed in-network for end-to-end learning by backpropagation from the pixelwise loss.
 * Note that the deconvolution filter in such a layer need not be fixed (e.g., to bilinear upsampling), but can be learned.
 * We append a 1 * 1 convolution with channel dimension 21 to predict scores for each of the PASCAL classes (including background) at each of the coarse output locations, followed by a deconvolution layer to bilinearly upsample the coarse outputs to pixel-dense outputs.
 
-### Upsampling is backwards strided convolution(Transpose Convolution)
+### Skip Connections
 
-<br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Ambient%20GAN/notation_paper.PNG?raw=true" width="100%" height="100%"> <br />
+<br /> <img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Skip%20Connection.jpg?raw=true"> <br />
 
 * The 32 pixel stride at the final prediction layer limits the scale of detail in the upsampled output. their output is dissatisfyingly coarse.
 * We address this by adding skips that combine the final prediction layer with lower layers with finer strides.
@@ -45,6 +45,6 @@ the computation is highly amortized over the overlapping regions of those patche
 
 # Result
 
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Ambient%20GAN/theoretical_0.PNG?raw=true" width="100%" height="100%"><br />
-<img src="https://github.com/Deepest-Project/Greedy-Survey/blob/ys/Papers/Ambient%20GAN/theoretical_1.PNG?raw=true" width="100%" height="100%">
+<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result1.jpg?raw=true"><br />
+<br/><img src="https://github.com/Deepest-Project/Greedy-Survey/blob/master/Papers/Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation/Result1.jpg?raw=true"><br />
 
