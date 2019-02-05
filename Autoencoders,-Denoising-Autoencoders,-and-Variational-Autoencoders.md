@@ -6,7 +6,7 @@ Vanilla autoencoders(AE), denoising autoencoders(DAE), and variational autoencod
 
 # Autoencoders(AE)
 ## Structure
-![Autoencoders](/Concepts/Autoencoders/2019-01-31-AE.png)
+![Autoencoders](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-AE.png)
 
 As seen in the above structure, autoencoders have the same input and output size. Ultimately we want the output to be the same as the input. We penalize the difference of the input $$ x $$ and the output $$ y $$.
 
@@ -40,7 +40,7 @@ where $$ q^0(X) $$ denotes the empirical distribution associated with our $$ N $
 
 # Denoising Autoencoders(DAE)
 ## Structure
-![Denoising Autoencoders](/Concepts/Autoencoders/2019-01-31-DAE.png)
+![Denoising Autoencoders](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-DAE.png)
 
 With the encoder and decoder formula the same, denoising autoencoders intentionally drop a specific portion of the pixels of the input $$ x $$ to zero, creating $$ \tilde{x} $$. Formally, we are sampling $$ \tilde{x} $$ from a stochastic mapping $$ q_D(\tilde{x}\vert x) $$. The loss is computed between the original $$ x $$ and the output $$ y $$.
 
@@ -129,7 +129,7 @@ The first underlined part (excluding the negative sign) is to be maximized. This
 
 The second term is the Kullback-Leibler Divergence between the approximated posterior $$ q_\phi(z \vert x_i) $$ and the prior $$ p(z) $$. This acts as a regularizer, forcing the approximated posterior to be similar to the prior distribution, which is a standard normal distribution.
 
-![Learned Manifold](/Concepts/Autoencoders/2019-01-31-Learned-Manifold.JPG)
+![Learned Manifold](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-Learned-Manifold.JPG)
 
 The above plots 2-dimensional latent variables of 500 test images for an AE and a VAE. As you can see, the distribution of latent variables of VAEs is close to the standard normal distribution, which is due to the regularizer. This is a virtue because, with this property, we can just easily sample a vector $$ z $$ from the standard normal distribution and feed it to the decoder network to generate a reasonable image. This is ideal because VAEs were intended as a generator in the first place.
 
@@ -137,7 +137,7 @@ The above plots 2-dimensional latent variables of 500 test images for an AE and 
 
 To train our VAE, we should be able to calculate the loss. Let's start with the **regularizer** term.
 
-![Gaussian Encoder](/Concepts/Autoencoders/2019-01-31-Gaussian-Encoder.JPG)
+![Gaussian Encoder](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-Gaussian-Encoder.JPG)
 
 We create our encoder network such that it calculates the mean and standard deviation of $$ q_\phi(z \vert x_i) $$. We then sample vector $$ z $$ from this Multivariate Gaussian distribution: $$ z \sim \mathcal{N}(\mu, \sigma^2 I) $$. 
 
@@ -148,7 +148,7 @@ $$ D_{KL}(q_\phi(z \vert x_i) \vert \vert p(z)) = \frac{1}{2}\sum_{i=1}^J \left(
 Now let's look at the **reconstruction loss** term. To calculate the log-likelihood of our image $$ \log(p_\theta(x_i \vert z)) $$, we should choose how to model our output. We have two choices.
 
 1. Multivariate Bernoulli Distribution  
-   ![Bernoulli Decoder](/Concepts/Autoencoders/2019-01-31-Bernoulli-Decoder.JPG)
+   ![Bernoulli Decoder](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-Bernoulli-Decoder.JPG)
 
    This is often reasonable for black and white images like those from MNIST. We binarize the training and testing images with threshold 0.5. This can be easily implemented using pytorch:
 
@@ -167,7 +167,7 @@ Now let's look at the **reconstruction loss** term. To calculate the log-likelih
    This is equivalent to the cross-entropy loss.
 
 2. Multivariate Gaussian Distribution  
-   ![Gaussian Decoder](/Concepts/Autoencoders/2019-01-31-Gaussian-Decoder.JPG)
+   ![Gaussian Decoder](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-Gaussian-Decoder.JPG)
 
    The probability density function of a Gaussian distribution is as follows.
 
