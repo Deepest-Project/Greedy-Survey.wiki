@@ -25,6 +25,6 @@ Here we list and detail out our progress, which includes but is not restricted t
 * [01.12] Single Image Super-Resolution ([history](https://github.com/Deepest-Project/Greedy-Survey/wiki/Progress-of-Single-Image-Super-Resolution))
 * [01.26] Autoencoders ([background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Bayesian-Statistics-and-Maximum-Likelihood-Estimation)/[explanation](https://github.com/Deepest-Project/Greedy-Survey/wiki/Autoencoders,-Denoising-Autoencoders,-and-Variational-Autoencoders)/[AE, DAE, VAE Implementations](https://github.com/jaywonchung/Learning-ML))
 
-# Posts
+# Tutorials
 * [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([github repo](https://github.com/jinh0park/cs231n-setup))
 * [01.31] Pytorch tutorial with Jupyter Notebook ([github repo](https://github.com/jaywonchung/Pytorch-Tutorial))
