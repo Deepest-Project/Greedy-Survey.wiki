@@ -24,7 +24,7 @@ Here we list and detail out our progress, which includes but is not restricted t
 # Concepts
 * [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets)/[brief_review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Reviewing-some-presentations-about-Generative-Adversarial-Nets))
 * [01.12] Single Image Super-Resolution ([history](https://github.com/Deepest-Project/Greedy-Survey/wiki/Progress-of-Single-Image-Super-Resolution))
-* [01.26, 02.02] Autoencoders ([background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Bayesian-Statistics-and-Maximum-Likelihood-Estimation)/[explanation](https://github.com/Deepest-Project/Greedy-Survey/wiki/Autoencoders,-Denoising-Autoencoders,-and-Variational-Autoencoders)/[AE, DAE Implementation](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Denoising%20Autoencoder))
+* [01.26, 02.02] Autoencoders ([background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Bayesian-Statistics-and-Maximum-Likelihood-Estimation)/[explanation](https://github.com/Deepest-Project/Greedy-Survey/wiki/Autoencoders,-Denoising-Autoencoders,-and-Variational-Autoencoders)/[AE, DAE Implementation](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Denoising-Autoencoder)/[VAE Implementation](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Variational-Autoencoder))
 
 # Tutorials
 * [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([github repo](https://github.com/jinh0park/cs231n-setup))
