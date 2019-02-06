@@ -2,6 +2,7 @@
 Here we list and detail out our progress, which includes but is not restricted to:
 * Stanford CS231n Assignments
 * Paper reviews
+* Implementations
 * Explorations of concepts, domains, fields, etc.
 
 # CS231n Assignments - Github
