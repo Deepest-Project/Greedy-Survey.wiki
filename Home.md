@@ -20,6 +20,7 @@ Here we list and detail out our progress, which includes but is not restricted t
 * [01.19] word2vec: Efficient Estimation of Word Representations in Vector Space([arXiv](https://arxiv.org/abs/1301.3781)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/word2vec:-Efficient-Estimation-of-Word-Representations-in-Vector-Space))
 * [01.26] AmbientGAN: Generative Models from Lossy Measurements ([paper](https://openreview.net/forum?id=Hy7fDog0b)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/AmbientGAN:-Generative-Models-from-Lossy-Measurements))
 * [02.02] Fully Convolutional Networks for Semantic Segmentation ([paper](https://arxiv.org/abs/1411.4038)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Fully-Convolutional-Networks-for-Semantic-Segmentation))
+* [02.16] Progressive Growing of GANs for Improved Quality, Stability, and Variation([arXiv](https://arxiv.org/abs/1710.10196)/[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Progressive-Growing-of-GANs-for-Improved-Quality,-Stability,-And-Variation))
 
 # Concepts
 * [01.05] Generative Adversarial Nets ([arXiv](https://arxiv.org/abs/1406.2661)/[background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Generative-Adversarial-Nets)/[brief_review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Reviewing-some-presentations-about-Generative-Adversarial-Nets))
@@ -30,4 +31,3 @@ Here we list and detail out our progress, which includes but is not restricted t
 * [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([github repo](https://github.com/jinh0park/cs231n-setup))
 * [01.31] Pytorch tutorial with Jupyter Notebook ([github repo](https://github.com/jaywonchung/Pytorch-Tutorial))
 * [02.08] DCGAN tutorial ([wiki page](https://github.com/Deepest-Project/Greedy-Survey/wiki/DCGAN-tutorial))
-* [02.16] Progressive Growing of GANs for Improved Quality, Stability, and Variation([arXiv](https://arxiv.org/abs/1710.10196)[review](https://github.com/Deepest-Project/Greedy-Survey/wiki/Progressive-Growing-of-GANs-for-Improved-Quality,-Stability,-And-Variation))
