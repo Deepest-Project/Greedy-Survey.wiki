@@ -2,9 +2,9 @@
 - [Youtube: 오토인코더의 모든 것] [1/3](https://www.youtube.com/watch?v=o_peo6U7IRM), [2/3](https://www.youtube.com/watch?v=rNh2CrTFpm4), [3/3](https://www.youtube.com/watch?v=LeVkjCuUdRs)
 - [My blog post (math formula displayed correctly)](https://jaywonchung.github.io/study/machine-learning/Autoencoders/)
 
-Vanilla autoencoders(AE), denoising autoencoders(DAE), and variational autoencoders(VAE) explained in this post. Referring to the [previous post](https://jaywonchung.github.io/study/machine-learning/MLE-and-ML/) on Bayesian statistics may help your understanding.
+Vanilla autoencoders(AE), denoising autoencoders(DAE), variational autoencoders(VAE), and conditional variational autoencoders(CVAE) are explained in this post. Referring to the [previous post](https://jaywonchung.github.io/study/machine-learning/MLE-and-ML/) on Bayesian statistics may help your understanding.
 
-# Autoencoders(AE)
+# Autoencoders (AE)
 ## Structure
 ![Autoencoders](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-AE.png)
 
@@ -38,7 +38,7 @@ $$\theta^*, \theta^{\prime *} = \underset{\theta, \theta^\prime}{\text{argmin}} 
 
 where $$ q^0(X) $$ denotes the empirical distribution associated with our $$ N $$ training examples.
 
-# Denoising Autoencoders(DAE)
+# Denoising Autoencoders (DAE)
 ## Structure
 ![Denoising Autoencoders](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-DAE.png)
 
@@ -55,7 +55,7 @@ $$ \begin{aligned}
 
 where $$ q^0(X, \tilde{X}) = q^0(X)q_D(\tilde{X}\vert X) $$. Since we cannot compute the expectation in the second line, we approximate it with the Monte Carlo technique by drawing $$ L $$ samples and computing their mean loss.
 
-# Variational Autoencoders(VAE)
+# Variational Autoencoders (VAE)
 ## Structure
 
 VAEs actually have the same network structure with AEs; an encoder that calculates latent variable $$ z $$ and a decoder that generates output image $$ y $$. Also, we train both networks such that the output image and the input image are the same. However, their ultimate goal is what's different. The goal of an autoencoder is to generate the best feature vector $$ z $$ from a given image, whereas the goal of a variational autoencoder is to generate realistic images from vector $$ z $$.
@@ -185,10 +185,25 @@ $$ \mathbb{E}_{q_\phi} \left[ \log p_\theta(x_i \vert z) \right] \approx \frac{1
 
 For convenience, we use $$ L = 1 $$ in implementation. 
 
+# Conditional Variational Autoencoders (CVAE)
+## Structure
+
+The CVAE essentially has the same structure and loss function as the VAE, but the input data is a bit different. Notice that in VAEs, we never used the labels of our training data. If we have labels, why don't we use them?
+
+![Conditional Variational Autoencoders](https://github.com/Deepest-Project/Greedy-Survey/blob/master/Concepts/Autoencoders/2019-01-31-CVAE.png)
+
+Now in conditional variational autoencoders, we concatenate the onehot labels with the input images, and also with the latent variables. Everything else is the same.
+
+## Implications
+
+What do we obtain by doing this? One good thing about this is that the latent variable no longer needs to encode which label the given input is. It only needs to encode its styles, or the **class-invariant features** of that image.
+
+Then, we can concatenate any onehot vector to generate an image of the intended class with the specific style encoded by the latent variable.
+
+For more images on generation, check out [my repository](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Conditional-Variational-Autoencoder)'s README file. 
+
 # Acknowledgements
 
-- Images in this post were borrowed from the following presentation by Hwalsuk Lee.
-
-  [https://www.slideshare.net/NaverEngineering/ss-96581209](https://www.slideshare.net/NaverEngineering/ss-96581209)
+- Images in this post were borrowed from the [presentation by Hwalsuk Lee](https://www.slideshare.net/NaverEngineering/ss-96581209).
 
 - I've implemented everything discussed here. Check out [my GitHub repository](https://github.com/jaywonchung/Learning-ML).
