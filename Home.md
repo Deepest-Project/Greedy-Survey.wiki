@@ -28,6 +28,7 @@ Here we list and detail out our progress, which includes but is not restricted t
 * The Autoencoder Family
     * [01.26] Autoencoder([background](https://github.com/Deepest-Project/Greedy-Survey/wiki/Background-knowledge-for-Bayesian-Statistics-and-Maximum-Likelihood-Estimation)/[explanation](https://github.com/Deepest-Project/Greedy-Survey/wiki/Autoencoders))
     * [02.02] Denoising Autoencoders, Variational-Autoencoders([AE, DAE Implementation](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Denoising-Autoencoder)/[VAE Implementation](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Variational-Autoencoder))
+    * [02.23] Conditional-Variational-Autoencoders([CVAE Implementation](https://github.com/jaywonchung/Learning-ML/tree/master/Implementations/Conditional-Denoising-Autoencoder))
 
 # Tutorials
 * [01.26] Tutorial for cs231n Assignment Setup with GCP(Google Cloud Platform) ([github repo](https://github.com/jinh0park/cs231n-setup))
