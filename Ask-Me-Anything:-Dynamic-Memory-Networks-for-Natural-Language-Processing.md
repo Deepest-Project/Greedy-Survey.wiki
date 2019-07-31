@@ -57,7 +57,7 @@ while not end_condition:
             2. calculate the degree of attention, g_t^i. This is a two-layer fully connected network forward pass.
             3. h_t^i = g_t^i * GRU(c_t, h_{t-1}^i) + (1-g_t^i) * h_{t-1}^i
         4. e^i = h_{T_C}^i
-        5. m^i = GRU(e^i i, m^{i-1}
+        5. m^i = GRU(e^i i, m^{i-1})
         6. i = i + 1
 
 => 마지막 m^{T_M} hidden state 벡터를 반환
@@ -66,7 +66,7 @@ while not end_condition:
 ```python
 while argmax(y_t) is not end_of_sequence:
 ```
-        1. a_t = GRU(y_{t-1}.q, a_{t+1})
+        1. a_t = GRU(y_{t-1}.q, a_{t-1})
         2. y_t = softmax(W * a_t)
 
 The answer generated in the t'th timestep is argmax(y_t).
